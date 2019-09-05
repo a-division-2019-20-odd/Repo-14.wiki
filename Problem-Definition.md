@@ -10,6 +10,7 @@
 | What is the deadline of the work?                                     |should be completed before 3 months.  |Constraint|
 | What should be the quality of the machine?                            |It should be of a good quality.        |Objective|
 | Do you want the machine to be AC operated or battery operated?        |Battery operated is a must feature.    |Function |
-| Should the machine be able to work for several hours uncharged?       |Yes, it should be consistent.          |Objective|
-| Cutting the paper?                                                    |Yes                                    |Function |
-| Folding the paper?                                                    |Yes                                    |Function |                           
+| What should be the duration for the machine to work with one-time charge?|More than 4 hours       |Constraint|
+| Cutting the paper needed?                                            |Yes                                    |Function |
+| Folding the paper needed?                                     |Yes                                    |Function |
+| Should it be easy to use?                                             |Yes it should be very user-friendly    |Objective|                           
