@@ -31,7 +31,7 @@
 | Should it be easy to use?                                             |Yes it should be very user-friendly    |Objective|
 | should it have a paper sensor?|Yes, it should have a light that turns on when it detects paper             |Function|
 ***
-### Obtain the information through basic survey and customer interaction and arrive at requirements.
+### Obtain the information through basic survey and customer interaction and arrive at requirements:
 ***
 |Observation and from Lit.Survey                                  | Requirements                                          |
 |-----------------------------------------------------------------|-------------------------------------------------------|
@@ -67,5 +67,6 @@ Priority among various objectives is set through a technique called Pairwise Com
 ***
 ## Rank the objectives in order of decreasing value of importance and the list is as follows:
 ***
+
    
                             
