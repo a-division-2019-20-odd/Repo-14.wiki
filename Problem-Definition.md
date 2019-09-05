@@ -7,4 +7,7 @@
 | What size do you want the machine to be?                              |2   2   2  ft       |       Constraint            |
 | What shape do you want the bags to be in?                             | Rectangular only   |       Constraint            |
 | Any special feature needed?                                           |should notify when the bag is complete.|Function  |
- |                    
+| What is the deadline of the work?                                     |should be completed before 3 months.   |Constraint|
+| What should be the quality of the machine?                            |It should be of a good quality.        |Objective |
+| Do you want the machine to be AC operated or battery operated?        |Battery operated is a must feature.    |Function  |
+| Should the machine be able to work for several hours uncharged?       |Yes, it should be consistent.          |Objective |                  
