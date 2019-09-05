@@ -1,3 +1,18 @@
+# PAPER BAG MAKING MACHINE
+***
+## NEED STATEMENT:
+***
+### A bag manufacturing company has received requirement from malls to design and manufacture various kinds of paper bags. It is now looking for a machine which can make paper bags.
+***
+1.Need Statement: "Paper Bag Making Machine"
+
+2.Designers: Kabir Bhattacharya, Krishna, Srihari, Anusha
+
+3.Clients: Malls
+
+4.Users: Malls
+
+***
 |                               Questions                               | Answer             |objective/function/constraint|
 |-----------------------------------------------------------------------|--------------------|-----------------------------|                             
 | Do you want the machine to be portable?                               |    yes, certainly  |       Objective            |
