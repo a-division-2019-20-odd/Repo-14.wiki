@@ -13,4 +13,16 @@
 | What should be the duration for the machine to work with one-time charge?|More than 4 hours       |Constraint|
 | Cutting the paper needed?                                            |Yes                                    |Function |
 | Folding the paper needed?                                     |Yes                                    |Function |
-| Should it be easy to use?                                             |Yes it should be very user-friendly    |Objective|                           
+| Should it be easy to use?                                             |Yes it should be very user-friendly    |Objective|
+| should it have a paper sensor?|Yes, it should have a light that turns on when it detects paper             |Function|
+***
+### Obtain the information through basic survey and customer interaction and arrive at requirements.
+***
+|Observation and from Lit.Survey                                  | Requirements                                          |
+|-----------------------------------------------------------------|-------------------------------------------------------|
+|Based on the weight of the machine and the weight that the user can easily carry.|The machine's total weight should not exceed 11kg |
+|Based on the thickness requirement of the paper bag |The paper used should not have a thickness less than 100 GSM|
+|Due to the busy schedule of users, they often tend to use the machine roughly|Material used to make the machine should be tough, non-toxic and should not have sharp edges|
+|Some people may not be technically sound enough to operate this machine but they still need it|Machine should be user-friendly|
+|Based on the cost of other paper bag machines in the competition|The machine making should not exceed more than Rs 3000|     
+                            
