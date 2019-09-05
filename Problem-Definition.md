@@ -39,5 +39,33 @@
 |Based on the thickness requirement of the paper bag |The paper used should not have a thickness less than 100 GSM|
 |Due to the busy schedule of users, they often tend to use the machine roughly|Material used to make the machine should be tough, non-toxic and should not have sharp edges|
 |Some people may not be technically sound enough to operate this machine but they still need it|Machine should be user-friendly|
-|Based on the cost of other paper bag machines in the competition|The machine making should not exceed more than Rs 3000|     
+|Based on the cost of other paper bag machines in the competition|The machine making should not exceed more than Rs 3000| 
+
+***
+## 1.1 List of design objectives:
+***
+01. Portability
+
+02. Automatic
+
+03. Good Quality
+
+04. Easy to use
+
+***  
+## 1.2 Prioritizing the identified design objective:
+***
+Priority among various objectives is set through a technique called Pairwise Comparison Chart(PCC):
+***
+| Objectives | Easy to Use | Portability | Automatic | Good Quality | Score |
+|------------|-------------|-------------|-----------|--------------|-------|
+| Easy to Use|   ***       | 0           | 0         | 1            | 1     |
+|Portability | 1           |***          |1          | 1            | 3     |
+|Automatic   | 1           |0            |***        | 1            | 2     |
+|Good Quality| 0           |0            |0          |***           | 0     |
+
+***
+## Rank the objectives in order of decreasing value of importance and the list is as follows:
+***
+   
                             
