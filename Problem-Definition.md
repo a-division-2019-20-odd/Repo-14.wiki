@@ -22,7 +22,7 @@
 | What size do you want the machine to be?                              |2x2x2 ft            |       Constraint           |
 | What shape do you want the bags to be in?                             | Rectangular only   |       Constraint           |
 | Any special feature needed?                                           |should notify on completion with a beep|Function |
-| What is the deadline of the work?                                     |should be completed before 3 months.  |Constraint|
+| What is the deadline of the work?                                     |should be strictly completed before 4 months.  |Constraint|
 | What should be the quality of the machine?                            |It should be of a good quality.        |Objective|
 | Do you want the machine to be AC operated or battery operated?        |Battery operated is a must feature.    |Function |
 | What should be the duration for the machine to work with one-time charge?|More than 4 hours       |Constraint|
@@ -67,6 +67,40 @@ Priority among various objectives is set through a technique called Pairwise Com
 ***
 ## Rank the objectives in order of decreasing value of importance and the list is as follows:
 ***
+1. Portability
+
+2. Automatic
+
+3. Easy to use
+
+4. Good Quality
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
+***
+### "Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality."
+***
+## 1.3 Identify constraints:
+***
+01. Budget should be constrained to Rs 3000.
+
+02. The size of the machine should be 2x2x2 ft.
+
+03. The shape of the bag should be rectangular only.
+
+04. Dimensions of paper bags should be 15x10x2 cm.
+
+05. Work should strictly be completed before 4 months.
+
+06. The machine has to work more than 4 hours with one-time charge.
+
+***
+### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality.The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft.The shape of the bag should be rectangular only with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 4 months and the machine has to work more than 4 hours with one-time charge."
+***
+
+
+
+
+
 
    
                             
