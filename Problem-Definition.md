@@ -6,7 +6,7 @@
 ***
 1.Need Statement: "Paper Bag Making Machine"
 
-2.Designers: Kabir Bhattacharya, Krishna, Srihari, Anusha
+2.Designers: Kabir Bhattacharya, Krishnagouda Patil, Srihari Khodai
 
 3.Clients: Malls
 
