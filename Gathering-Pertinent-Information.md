@@ -1,52 +1,43 @@
-# Pertinent Information
-
-**TASK:** FABRICATING A LOW COST PAPER BAG MAKING MACHINE TO REDUCE THE USAGE OF PLASTIC BAGS IN ALL NECESSARY FIELDS
-
+# Paper bag making machine
 ***
 
-**INTRODUCTION:** WE NEED SMALL SIZE BAGS EVERY DAY FOR VARIOUS PURPOSES LIKE GROCERY,FRUITS AND VEGETABLES.
+**INTRODUCTION:** We need small size bags everyday for various purposes like grocery, fruits and vegetables.
 
-PLASTIC SHOPING BAGS HAVE A SURPRISINGLY SIGNIFICANT ENVIRONMENTAL IMPACT FOR SOMETHING SO SEEMINGLY INNOCUOUS.PLASTIC
+Plastic shopping bags have a surprisingly significant environmental impact for something so seemingly innocuous. Plastic
  
-SHOPPING BAGS KILL LARGE NUMBER OF WILDLIFE EACH YEAR ONE OF THE MOST DRAMATIC IMPACTS IS ON MARINE LIFE
-
-SO TO AVOID ABOVE HARMFUL EFFECTS OF PLASTIC BAGS,VIABLE ALTERNATIVE IS REQUIRED WHICH IS PAPER BAG ACTUALLY, PAPER BAG IS
-
- BEING USED BUT IN VERY SMALL SCALE 3.A MACHINE WHOSE INITIAL COST IS LESS ,WHICH DOES NOT REQUIRE ANY SPECIAL PAPER,WHICH 
-
-CAN BE USED FOR SMALL SCALE PRODUCTION HAS TO BE DEVELOPED.
+shopping bags kill large number of wildlife each year. One of the most dramatic impacts is on marine life.
 
 ***
 
-**METHODOLOGY:** MATERIALS AND METHODS REQUIRED FOR DEVELOPING THE MACHINE 1.RAW PAPER 2.MAPTARISEDGLUE CONTAINER 
+**SOLUTION TO THE PROBLEM:** So to avoid the usage of plastic bags, a viable alternative is required. This alternative is 
 
-3.CONVEYER BELT
+paper bags. Actually paper bags are being used, but in a very small scale. Therefore, the need of the hour is to stop 
 
-4.FLAPING MECHANISM
-
-***
-
-**DESIGN CALCULATION:** 1.DESIGN OF BEARING 2.DESIGN OF SHAFT a)WEIGHT OF BELT b)PULL OF BELTS c)ECCENTRIC MOUNTING 
-
-d)MISALIGNMENT
+using plastic bags, and use paper bags for grocery, shopping and other day to day activities.
 
 ***
+## Processes involved in a paper bag machine:
 
-**COMPONENT SPECIFICATION:** 1.MOTOR 2.GEAR 3.FRAME 4.ROLLER 5.BELT
+1.Cutting
+
+2.Folding
+
+3.Gluing
+
+4.Printing
+
+5.Attaching the handle to the bag
+***
+## Subsystems of a paper bag machine:
+
+1.Paper intake unit.
+
+2.Paper cutting unit.
+
+3.
 
 ***
-
-**FUTURE SCOPE:** APPLICATIONS 1)FOR MAKING PAPER ENVELOP 2)FOR ENCLOSING LETTERS 3)FOR BROACHERS
-
-***
-
-
-# sources
-
-***
-there are many sources regarding this project, but all the projects do not provide us with direct information required to build the paper bag making machine.
-
-Calcuation of the cost estimation for the existing solution:
+##### Calcuation and cost estimation for the materials used to make the paper bag machine:
 
 |S.No.|Item|Quantity|COST|
 |-----|----|--------|----|
