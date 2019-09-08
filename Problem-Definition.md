@@ -26,8 +26,6 @@
 | What should be the quality of the machine?                            |It should be of a good quality.        |Objective|
 | Do you want the machine to be AC operated or battery operated?        |Battery operated is a must feature.    |Function |
 | What should be the duration for the machine to work with one-time charge?|More than 4 hours       |Constraint|
-| Cutting the paper needed?                                            |Yes                                    |Function |
-| Folding the paper needed?                                     |Yes                                    |Function |
 | Should it be easy to use?                                             |Yes it should be very user-friendly    |Objective|
 | should it have a paper sensor?|Yes, it should have a light that turns on when it detects paper             |Function|
 ***
