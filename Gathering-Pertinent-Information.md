@@ -1,18 +1,14 @@
 # Paper bag making machine
 ***
 
-**INTRODUCTION:** We need small size bags everyday for various purposes like grocery, fruits and vegetables. Plastic 
-
-shopping bags have a surprisingly significant environmental impact for something so seemingly innocuous. Plastic
- 
-shopping bags kill large number of wildlife each year. One of the most dramatic impacts is on marine life.
+**INTRODUCTION:** We need small size bags everyday for various purposes like grocery, fruits and vegetables.Plastic 
+shopping bags have a surprisingly significant environmental impact for something so seemingly innocuous.Plastic
+ shopping bags kill large number of wildlife each year. One of the most dramatic impacts is on marine life.
 
 ***
 
 **SOLUTION TO THE PROBLEM:** So to avoid the usage of plastic bags, a viable alternative is required. This alternative is 
-
 paper bags. Actually paper bags are being used, but in a very small scale. Therefore, the need of the hour is to stop 
-
 using plastic bags, and use paper bags for grocery, shopping and other day to day activities.
 
 ***
