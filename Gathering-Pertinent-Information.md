@@ -34,7 +34,11 @@ using plastic bags, and use paper bags for grocery, shopping and other day to da
 
 2.Paper cutting unit.
 
-3.
+3.Paper folding unit.
+
+4.Paper gluing unit.
+
+5.Handle attaching unit.
 
 ***
 ##### Calcuation and cost estimation for the materials used to make the paper bag machine:
