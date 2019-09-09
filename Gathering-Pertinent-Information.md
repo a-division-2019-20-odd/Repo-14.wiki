@@ -1,4 +1,4 @@
-# Paper bag making machine
+# _Paper bag making machine:_
 ***
 
 **INTRODUCTION:** We need small size bags everyday for various purposes like grocery, fruits and vegetables.Plastic 
@@ -59,12 +59,17 @@ using plastic bags, and use paper bags for grocery, shopping and other day to da
 
 Step 1 : Roll Paper Feeding and Folding At the initial stage of manufacturing process, the paper roll is unwound and fed 
 into the machine, using some sort of feeders or rollers.
+
 Step 2 : Paper Bag Forming This is the main part of the process where the paper fed is converted into cylindrical tube by 
 sealing both the ends. 
+
 Step 3 : After the sealing process, cutting is completed, that is, work of the next unit is to cut the tube-like paper 
 into desired length. 
+
 Step 4 : Gluing is done after step 3. We have paper tubes of required length. Then we seal the bottom end of the bag. 
+
 Step 5 : The glued bottom end section is now folded to make it stick properly. 
+
 Step 6 : Finishing is done after the whole process is completed, the bags are stacked and ready to be used.
 
 ***
