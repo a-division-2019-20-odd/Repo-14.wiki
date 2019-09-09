@@ -1,4 +1,4 @@
-# PAPER BAG MAKING MACHINE
+# _PAPER BAG MAKING MACHINE:_
 ***
 ## NEED STATEMENT:
 ***
@@ -6,7 +6,7 @@
 ***
 1.Need Statement: "Paper Bag Making Machine"
 
-2.Designers: Kabir Bhattacharya, Krishnagouda Patil, Srihari Khodai
+2.Designers: Kabir Bhattacharya, Krishnagouda Patil, Srihari Khoday, Aniket S.P.
 
 3.Clients: Malls
 
