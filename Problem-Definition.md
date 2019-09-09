@@ -16,7 +16,7 @@
 |                               Questions                               | Answer             |objective/function/constraint|
 |-----------------------------------------------------------------------|--------------------|-----------------------------|                             
 | Do you want the machine to be portable?                               |    yes, certainly  |       Objective            |
-| Do you want it to be automatic or manual?                             |    Automatic       |       Objective            |
+| Do you want it to be semi-automatic or manual?                             | semi-Automatic       |       Objective            |
 | Whats is your budget?                                                 | within Rs 3000     |       Constraint           |
 | What should the dimensions of the paper bags be?                      | 15x10x2 cm         |       Constraint           |
 | What size do you want the machine to be?                              |2x2x2 ft            |       Constraint           |
@@ -44,7 +44,7 @@
 ***
 01. Portability
 
-02. Automatic
+02. Semi-Automatic
 
 03. Good Quality
 
