@@ -5,5 +5,5 @@
 | Kabir Bhattacharya       | 143                    |
 | Krishnagouda Patil       | 118                    |
 | Srihari Khodai           | 134                    |
-| Aniket                   |                        |
+| Aniket Padwalkar         | 133                    |
 | Anusha                   |                        |
