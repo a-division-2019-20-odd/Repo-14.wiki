@@ -8,7 +8,7 @@
 
 2.Designers: Kabir Bhattacharya, Krishnagouda Patil, Srihari Khoday, Aniket S.P.
 
-3.Clients: Malls
+3.Clients: Unnati Koppikar Ma'am.
 
 4.Users: Malls
 
