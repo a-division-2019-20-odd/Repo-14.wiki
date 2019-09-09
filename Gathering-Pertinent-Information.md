@@ -77,6 +77,6 @@ Step 4 : Gluing is done after step 3. We have paper tubes of required length. Th
 
 Step 5 : The glued bottom end section is now folded to make it stick properly. 
 
-Step 6 : Finishing After the whole process is done, the bags are stacked and ready to be used.
+Step 6 : Finishing is done after the whole process is completed, the bags are stacked and ready to be used.
 
 ***
