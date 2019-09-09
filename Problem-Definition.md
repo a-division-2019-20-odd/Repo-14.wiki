@@ -38,8 +38,7 @@
 |Based on the weight of the machine and the weight that the user can easily carry.|The machine's total weight should not exceed 11kg |
 |Based on the thickness requirement of the paper bag |The paper used should not have a thickness less than 100 GSM|
 |Due to the busy schedule of users, they often tend to use the machine roughly|Material used to make the machine should be tough, non-toxic and should not have sharp edges|
-|Some people may not be technically sound enough to operate this machine but they still need it|Machine should be user-friendly|
-|Based on the cost of other paper bag machines in the competition|The machine making should not exceed more than Rs 3000| 
+|Some people may not be technically sound enough to operate this machine but they still need it|Machine should be semi user-friendly|
 
 ***
 ## 1.1 List of design objectives:
@@ -48,9 +47,9 @@
 
 02. Semi-Automatic
 
-03. Good Quality
+03. Good Quality( Rigid, non-toxic and stable)
 
-04. Easy to use
+04. Semi user-friendly 
 
 ***  
 ## 1.2 Prioritizing the identified design objective:
@@ -59,19 +58,19 @@ Priority among various objectives is set through a technique called Pairwise Com
 ***
 | Objectives | Easy to Use | Portability | Automatic | Good Quality | Score |
 |------------|-------------|-------------|-----------|--------------|-------|
-| Easy to Use|   ***       | 0           | 0         | 1            | 1     |
+|Semi user-friendly|   ***       | 0           | 0         | 1            | 1     |
 |Portability | 1           |***          |1          | 1            | 3     |
-|Automatic   | 1           |0            |***        | 1            | 2     |
-|Good Quality| 0           |0            |0          |***           | 0     |
+|Semi-Automatic   | 1           |0            |***        | 1            | 2     |
+|Good Quality(rigid,non-toxic and stable)| 0           |0            |0          |***           | 0     |
 
 ***
 ## Rank the objectives in order of decreasing value of importance and the list is as follows:
 ***
 1. Portability
 
-2. Automatic
+2. Semi-Automatic
 
-3. Easy to use
+3. Semi User-friendly
 
 4. Good Quality
 
