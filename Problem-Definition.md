@@ -99,10 +99,11 @@ Based on the information gathered through interaction with client, initial surve
 01. Paper Sensors should be there which consist of a light which turns on after detection of paper.
 02. Cutting the paper into required shapes.
 03. Folding the paper.
-04. Should give a beep sound on completion of the paper bags.
+04. Gluing the paper.
+05. Should give a beep sound on completion of the paper bags.
 
 ***
-### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality. The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft. Paper Sensors should be there which consist of a light which turns on after detection of paper. The paper should be cut and folded appropriately and the shape of the bag should be rectangular only with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 4 months and the machine has to work more than 4 hours with one-time charge. The machine should also give a beep sound on completion of the paper bags."
+### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality. The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft. Paper Sensors should be there which consist of a light which turns on after detection of paper. The paper should be cut,folded and glued appropriately and the shape of the bag should be rectangular only with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 4 months and the machine has to work more than 4 hours with one-time charge. The machine should also give a beep sound on completion of the paper bags."
 ***
 
 
