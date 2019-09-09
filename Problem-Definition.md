@@ -25,7 +25,7 @@
 | What is the deadline of the work?                                     | before 3 months.  |Constraint|
 | What should be the quality of the machine?                            |It should be of a non-toxic quality, rigid and stable.        |Objective|
 | Do you want the machine to be AC operated or battery? | It should be AC Operated. | Constraint |
-| Should it semi user-friendly?                                            |Yes   |Objective|
+| Should it be semi user-friendly?                                            |Yes   |Objective|
 | should it have a paper sensor?|Yes     |Function|
 | should the paper be added manually?    | Yes | Function|
 | should the paper be inserted in a roll or a specific shape?| 30x20x4 cm( reduced to half)| Constraint |
