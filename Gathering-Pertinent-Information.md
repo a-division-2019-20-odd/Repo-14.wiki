@@ -80,3 +80,14 @@ Step 5 : The glued bottom end section is now folded to make it stick properly.
 Step 6 : Finishing is done after the whole process is completed, the bags are stacked and ready to be used.
 
 ***
+## System Units of a Paper Bag Machine:
+
+**1.** **Paper feeder:** The automatic paper feeder is a feature which feeds the paper one page at a time into the system because it is easy to grab one paper which will automatically feed through the system. Paper feeders are described by speed, in pages per minute and capacity, usually in the range from 10 sheets to 200.
+
+**2.** **Glue Dispenser:** To put the glue on desired locations of the page the Glue dispenser is used. The Glue level sensor is used to detect the level of glue.
+
+**3.** **Partial Paper cutter actuator:** The partial paper cutter actuator is used to give the cuts at specific points of the page coming from the paper feeder so as to ease the folding of the paper. The paper cutter will move up and down during the production of the paper bags.
+
+**4.** **Fold and Paste Unit:** After putting the glue on desired locations and giving fold mark by the paper cutter, the system automatically fold and paste the paper to produce the ready paper bags through second roller mechanism. After folding and pasting, the ready bags are automatically collected beneath the system.
+
+***
