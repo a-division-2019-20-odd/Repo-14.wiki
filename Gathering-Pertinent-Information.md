@@ -58,4 +58,24 @@ using plastic bags, and use paper bags for grocery, shopping and other day to da
 |11|fabrication|-|3000|
 |12|other|-|1500|
 |  |total|-|17150|
+***
+## Working of a paper bag machine:
+Step 1 : Roll Paper Feeding and Folding At the initial stage of manufacturing process, the paper roll is unwound and feed 
 
+into the machine using some sort of feeder or rollers.
+
+ Step 2 : Paper Bag Forming This is the main part of the process where the paper fed is converted into cylindrical tube by 
+
+sealing both the ends. 
+
+Step 3 : Cutting After the sealing process is completed, work of the next unit is to cut the tube-like paper into desired 
+
+length. 
+
+Step 4 : Gluing After step 3, we have paper tubes of required length. Then we seal the bottom end of the bag. 
+
+Step 5 : End Folding The glued bottom end section is now folded to make it stick properly. Step 6 : Finishing After all 
+
+the process done, the bags are stacked and ready to be used.
+
+***
