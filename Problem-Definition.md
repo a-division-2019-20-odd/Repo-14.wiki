@@ -72,11 +72,12 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 3. Semi User-friendly
 
-4. Good Quality
+4. Good Quality( Rigid, non-toxic and stable)
+***
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:
 ***
-### "Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality."
+### "Design a paper bag making machine which is portable. It aims to be semi-automatic, should be semi user-friendly and is of a good quality( Rigid, non-toxic and stable)."
 ***
 ## 1.3 Identify constraints:
 ***
@@ -84,27 +85,24 @@ Based on the information gathered through interaction with client, initial surve
 
 02. The size of the machine should be 2x2x2 ft.
 
-03. The shape of the bag should be rectangular only.
+03. The shape of the bag should be rectangular.
 
 04. Dimensions of paper bags should be 15x10x2 cm.
 
-05. Work should strictly be completed before 4 months.
-
-06. The machine has to work more than 4 hours with one-time charge.
+05. Work should be completed before 3 months.
 
 ***
-### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality.The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft.The shape of the bag should be rectangular only with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 4 months and the machine has to work more than 4 hours with one-time charge."
+### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be semi-automatic, should be semi user-friendly and is of a good quality( Rigid, non-toxic and stable).The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft.The shape of the bag should be rectangular with dimensions of paper bags 15x10x2 cm. Work should be completed before 3 months."
 ***
 ## 1.4 Establish Functions:
 ***
-01. Paper Sensors should be there which consist of a light which turns on after detection of paper.
-02. Cutting the paper into required shapes.
-03. Folding the paper.
-04. Gluing the paper.
-05. Should give a beep sound on completion of the paper bags.
+01. Paper Sensors should be there.
+02. Folding the paper.
+03. Gluing the paper.
+04. Should give a beep sound on completion of the paper bags.
 
 ***
-### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be automatic, should be easy to use and is of a good quality. The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft. Paper Sensors should be there which consist of a light which turns on after detection of paper. The paper should be cut,folded and glued appropriately and the shape of the bag should be rectangular only with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 4 months and the machine has to work more than 4 hours with one-time charge. The machine should also give a beep sound on completion of the paper bags."
+### Revised Problem Definition:"Design a paper bag making machine which is portable. It aims to be semi-automatic, should be semi user-friendly and is of a good quality( Rigid, non-toxic and stable). The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft. Paper Sensors should be there. The paper should be folded and glued appropriately and the shape of the bag should be rectangular with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 3 months. The machine should also give a beep sound on completion of the paper bags."
 ***
 
 
