@@ -15,19 +15,21 @@
 ***
 |                               Questions                               | Answer             |objective/function/constraint|
 |-----------------------------------------------------------------------|--------------------|-----------------------------|                             
-| Do you want the machine to be portable?                               |    yes, certainly  |       Objective            |
+| Do you want the machine to be portable?                               |    yes |       Objective            |
 | Do you want it to be semi-automatic or manual?                             | semi-Automatic       |       Objective            |
-| Whats is your budget?                                                 | within Rs 3000     |       Constraint           |
+| Whats is your budget?                                                 |  Rs 3000     |       Constraint           |
 | What should the dimensions of the paper bags be?                      | 15x10x2 cm         |       Constraint           |
 | What size do you want the machine to be?                              |2x2x2 ft            |       Constraint           |
-| What shape do you want the bags to be in?                             | Rectangular only   |       Constraint           |
+| What shape do you want the bags to be in?                             | Rectangular  |       Constraint           |
 | Any special feature needed?                                           |should notify on completion with a beep|Function |
-| What is the deadline of the work?                                     |should be strictly completed before 4 months.  |Constraint|
-| What should be the quality of the machine?                            |It should be of a good quality.        |Objective|
-| Do you want the machine to be AC operated or battery operated?        |Battery operated is a must feature.    |Function |
-| What should be the duration for the machine to work with one-time charge?|More than 4 hours       |Constraint|
-| Should it be easy to use?                                             |Yes it should be very user-friendly    |Objective|
-| should it have a paper sensor?|Yes, it should have a light that turns on when it detects paper             |Function|
+| What is the deadline of the work?                                     |should be completed before 3 months.  |Constraint|
+| What should be the quality of the machine?                            |It should be of a non-toxic quality, rigid and stable.        |Objective|
+| Do you want the machine to be AC operated or battery? | It should be AC Operated. | Constraint |
+| Should it semi user-friendly?                                            |Yes   |Objective|
+| should it have a paper sensor?|Yes     |Function|
+| should the paper be added manually?    | Yes | Function|
+| should the paper be inserted in a roll or a specific shape?| 30x20x4 cm( reduced to half)| Constraint |
+| Which quality glue should be used? synthetic or natural? | Synthetic | Function |
 ***
 ### Obtain the information through basic survey and customer interaction and arrive at requirements:
 ***
