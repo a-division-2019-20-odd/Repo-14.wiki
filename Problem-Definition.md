@@ -18,11 +18,11 @@
 | Do you want the machine to be portable?                               |    yes |       Objective            |
 | Do you want it to be semi-automatic or manual?                             | semi-Automatic       |       Objective            |
 | Whats is your budget?                                                 |  Rs 3000     |       Constraint           |
-| What should the dimensions of the paper bags be?                      | 15x10x2 cm         |       Constraint           |
+| What should be the dimensions of the paper bags?                      | 15x10x2 cm         |       Constraint           |
 | What size do you want the machine to be?                              |2x2x2 ft            |       Constraint           |
 | What shape do you want the bags to be in?                             | Rectangular  |       Constraint           |
 | Any special feature needed?                                           |should notify on completion with a beep|Function |
-| What is the deadline of the work?                                     |should be completed before 3 months.  |Constraint|
+| What is the deadline of the work?                                     | before 3 months.  |Constraint|
 | What should be the quality of the machine?                            |It should be of a non-toxic quality, rigid and stable.        |Objective|
 | Do you want the machine to be AC operated or battery? | It should be AC Operated. | Constraint |
 | Should it semi user-friendly?                                            |Yes   |Objective|
