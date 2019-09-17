@@ -8,4 +8,8 @@
 |-------------------------------------------------------------|----------------------------------------------------------|
 |  Install a folding unit.                                    | It folds the paper into appropriate size.                |
 |  Install a glue container.                                  | It glues the paper.                                      |
+|  Insert the paper                                           | It receives the paper.                                   |
+|  Insert the command                                         | Receive the command.                                     |
+|  Install paper sensors.                                     | paper will be sensed                                     |
+
  
