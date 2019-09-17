@@ -11,5 +11,13 @@
 |  Insert the paper                                           | It receives the paper.                                   |
 |  Insert the command                                         | Receive the command.                                     |
 |  Install paper sensors.                                     | paper will be sensed                                     |
+***
+### Black Box Container:
+***
+|    Electric energy-------------->  |                Paper             |  Sound Energy------------>  |
+|------------------------------------|----------------------------------|-----------------------------|
+|    Folding unit----------------->  |                bag               | Folded paper--------------> |
+|    glue container--------------->  |                making            | Glued paper---------------> |
+|    paper sensor----------------->  |                machine           | paper is sensed-----------> |
 
  
