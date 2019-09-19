@@ -25,7 +25,7 @@
 ***
 ### Morphological chart:
 ***
-|    Functions  | Mean 1         |   Mean 2       |   Mean 3            |  Mean 4                    |
+|    Functions  | Mean 1         |   Mean 2       |   Mean 3            |           Mean 4           |
 |---------------|----------------|----------------|---------------------|----------------------------|
 |1) Folding the paper| Cardboard press|Wooden Clamps | Metal press  | *****                          |
 |2) Gluing the paper| Motorized glue bottles| Tape  | *****            |***** |*****                 |
