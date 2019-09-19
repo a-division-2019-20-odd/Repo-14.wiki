@@ -16,11 +16,17 @@
 ***
 ### Functions of paper bag making machine:
 1)Receives the paper of certain dimensions through the conveyor belt.
+
 2)light energy in the form of light emitting diode glows when command is sent to the machine.
+
 3)Receives the command and executes the work to be done.
+
 4)Folds the paper into the form of paper bags.
+
 5)joins the paper with the help of glue.
+
 6)It stores the paper bags in a box.
+
 7)it receives the plain paper which is taken as input and paper bags are given out as output.
 ***
 ### Morphological chart:
