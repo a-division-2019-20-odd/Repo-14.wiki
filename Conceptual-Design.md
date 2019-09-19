@@ -27,10 +27,10 @@
 ***
 |    Functions  | Mean 1         |   Mean 2       |   Mean 3            |  Mean 4                    |
 |---------------|----------------|----------------|---------------------|----------------------------|
-|1) Folding the paper| Cardboard press|Wooden Clamps | Metal press  | *****   |
-|2) Gluing the paper| Motorized glue bottles| Tape  | |***** |*****  |
-|3) Transferring the paper| Conveyor belt | Rollers | Tray system  | Ramp  |
-|4) Sensing the paper| LED light turns on| *****|*****|*****|
-|5) Type of motor used| DC Motor | Skipper motor | Servo Motor | 
+|1) Folding the paper| Cardboard press|Wooden Clamps | Metal press  | *****                          |
+|2) Gluing the paper| Motorized glue bottles| Tape  | *****            |***** |*****                 |
+|3) Transferring the paper| Conveyor belt | Rollers | Tray system  | Ramp                            |
+|4) Sensing the paper| LED light turns on| *****|*****|*****                                         |
+|5) Type of motor used| DC Motor | Skipper motor | Servo Motor                                       | 
 
  
