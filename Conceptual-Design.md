@@ -43,4 +43,6 @@ Glass box
 |4) Sensing the paper| LED light turns on| *****|*****|*****                                         |
 |5) Type of motor used| DC Motor | Skipper motor | Servo Motor                                       | 
 
+![design 1](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%201.jfif)
+
  
