@@ -14,10 +14,23 @@
 ***
 ### Black Box Container:
 ***
-|    Electric energy-------------->  |                Paper             |  Sound Energy------------>  |
-|------------------------------------|----------------------------------|-----------------------------|
-|    Folding unit----------------->  |                bag               | Folded paper--------------> |
-|    glue container--------------->  |                making            | Glued paper---------------> |
-|    paper sensor----------------->  |                machine           | paper is sensed-----------> |
+### Functions of paper bag making machine:
+1)Receives the paper of certain dimensions through the conveyor belt.
+2)light energy in the form of light emitting diode glows when command is sent to the machine.
+3)Receives the command and executes the work to be done.
+4)Folds the paper into the form of paper bags.
+5)joins the paper with the help of glue.
+6)It stores the paper bags in a box.
+7)it receives the plain paper which is taken as input and paper bags are given out as output.
+***
+### Morphological chart:
+***
+|    Functions  | Mean 1         |   Mean 2       |   Mean 3       |  Mean 4        |
+|---------------|----------------|----------------|----------------|----------------|
+|1) Folding the paper| Cardboard press|Wooden Clamps | Metal press  | *****   |
+|2) Gluing the paper| Motorized glue bottles| Tape  | |***** |*****  |
+|3) Transferring the paper| Conveyor belt | Rollers | Tray system  | Ramp  |
+|4) Sensing the paper| LED light turns on| *****|*****|*****|
+|5) Type of motor used| DC Motor | Skipper motor | Servo Motor | 
 
  
