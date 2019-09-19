@@ -44,5 +44,7 @@ Glass box
 |5) Type of motor used| DC Motor | Skipper motor | Servo Motor                                       | 
 
 ![design 1](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%201.jfif)
+design 1
+![design 2](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%202.jfif)
 
  
