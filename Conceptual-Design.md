@@ -46,5 +46,7 @@ Glass box
 ![design 1](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%201.jfif)
 design 1
 ![design 2](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%202.jfif)
-
+design 2
+![design 3](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%203.jfif)
+design 3
  
