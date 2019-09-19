@@ -13,6 +13,7 @@
 |  Install paper sensors.                                     | paper will be sensed                                     |
 ***
 ### Black Box Container:
+![black box](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/Black%20box.jpg)
 ***
 ### Functions of paper bag making machine:
 1)Receives the paper of certain dimensions through the conveyor belt.
