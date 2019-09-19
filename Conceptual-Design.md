@@ -30,6 +30,7 @@
 
 7)it receives the plain paper which is taken as input and paper bags are given out as output.
 ***
+![functional tree](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/functional%20tree%20new.jpg)
 ### Morphological chart:
 ***
 |    Functions  | Mean 1         |   Mean 2       |   Mean 3            |           Mean 4           |
