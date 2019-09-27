@@ -37,6 +37,8 @@
 | Insert the paper        | Intake of paper         |
 | | Transfers the paper into the folding subsystem  |
 | | Folding takes place |
+| | transferred to gluing subsystem |
+| | Gluing takes place |
 | | Alerts on process completion |
 | | The paper bag is obtained as the final output   | 
 
