@@ -6,11 +6,9 @@
 ***
 |      Inputs                                                 |    Output                                                |
 |-------------------------------------------------------------|----------------------------------------------------------|
-|  Install a folding unit.                                    | It folds the paper into appropriate size.                |
-|  Install a glue container.                                  | It glues the paper.                                      |
-|  Insert the paper                                           | It receives the paper.                                   |
-|  Insert the command                                         | Receive the command.                                     |
-|  Install paper sensors.                                     | paper will be sensed                                     |
+|  Electrical energy                                          | Solid Matter              |
+|  Paper                                                       | Paper Bags                                            |
+
 ***
 ### Black Box Container:
 ![black box](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/Black%20box.jpg)
@@ -29,6 +27,20 @@
 6)It stores the paper bags in a box.
 
 7)it receives the plain paper which is taken as input and paper bags are given out as output.
+
+***
+# User Interaction System Behavior: 
+
+|User Interaction| System Behavior                  |
+|----------------|----------------------------------|
+| Turn on the power supply| Machine gets activated  |
+| Insert the paper        | Intake of paper         |
+| | Transfers the paper into the folding subsystem  |
+| | Folding takes place |
+| | Alerts on process completion |
+| | The paper bag is obtained as the final output   | 
+
+
 ***
 ![functional tree](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/functional%20tree%20new.jpg)
 Glass box
