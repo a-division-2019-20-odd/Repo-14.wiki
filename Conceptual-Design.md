@@ -35,7 +35,7 @@
 
 10)Bags are Dispatched.
 
-11) Stores the paper bags.
+11)Stores the paper bags.
 
 12)Hence paper bags are stored.
 
