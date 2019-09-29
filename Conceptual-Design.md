@@ -13,20 +13,14 @@
 ### Black Box Container:
 ![black box](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/Black%20box.jpg)
 ***
-### Functions of paper bag making machine:
-1)Receives the paper of certain dimensions through the conveyor belt.
+### Main functions of paper bag making machine:
+1)Receives the paper of certain dimensions.
 
-2)light energy in the form of light emitting diode glows when command is sent to the machine.
+2)Folds the paper into the form of paper bags of dimensions 15x10x2 cm.
 
-3)Receives the command and executes the work to be done.
+3)joins the paper with the help of glue.
 
-4)Folds the paper into the form of paper bags.
-
-5)joins the paper with the help of glue.
-
-6)It stores the paper bags in a box.
-
-7)it receives the plain paper which is taken as input and paper bags are given out as output.
+4)It stores the paper bags in a box.
 
 ***
 # User Interaction System Behavior: 
@@ -40,7 +34,7 @@
 | | transferred to gluing subsystem |
 | | Gluing takes place |
 | | Alerts on process completion |
-| | The paper bag is obtained as the final output   | 
+| | The paper bag is obtained as the final output and stored in a box | 
 
 
 ***
