@@ -6,8 +6,8 @@
 ***
 |      Inputs                                                 |    Output                                                |
 |-------------------------------------------------------------|----------------------------------------------------------|
-|  Electrical energy                                          | Solid Matter              |
-|  Paper                                                       | Paper Bags                                            |
+|  Electrical energy                                          | Sound energy and light energy |
+|  Paper and Glue                                                     | Paper Bags  |
 
 ***
 ### Black Box Container:
@@ -51,11 +51,11 @@ Glass box
 ***
 |    Functions  | Mean 1         |   Mean 2       |   Mean 3            |           Mean 4           |
 |---------------|----------------|----------------|---------------------|----------------------------|
-|1) Folding the paper| Cardboard press|Wooden Clamps | Metal press  | *****                          |
-|2) Gluing the paper| Motorized glue bottles| Tape  | *****            |***** |*****                 |
-|3) Transferring the paper| Conveyor belt | Rollers | Tray system  | Ramp                            |
-|4) Sensing the paper| LED light turns on| *****|*****|*****                                         |
-|5) Type of motor used| DC Motor | Skipper motor | Servo Motor                                       | 
+|1) Paper Input| Conveyor Belt|Rollers | By Hand  | Robotic Arm          |
+|2) Folding| Cylinders| Scales | Wooden Planks        |Steel Railings|
+|3) Gluing the paper| Glue | Thread | Tape | Adhesives             |
+|4) Indication of process completion| Alarm| Buzzer|LED Lights|Sensors                             |
+|5) Transporting the paper bag| Conveyor Belt| Rollers  | Mechanical push | Robotic Arm|
 ***
 
 ![design 1](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%201.jfif)
