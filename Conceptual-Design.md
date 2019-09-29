@@ -14,13 +14,36 @@
 ![black box](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/Black%20box.jpg)
 ***
 ### Main functions of paper bag making machine:
-1)Receives the paper of certain dimensions.
 
-2)Folds the paper into the form of paper bags of dimensions 15x10x2 cm.
+1)Switching on the machine.
 
-3)joins the paper with the help of glue.
+2)The machine starts.
 
-4)It stores the paper bags in a box.
+3)Insert papers of specified dimensions.
+
+4)Receives the paper of certain dimensions one by one.
+
+5)Indicates the presence of paper and glue.
+
+6)Folds the paper .
+
+7)Paper is only folded such that the dimensions of paper bags is 15x10x2 cm.
+
+8)The paper is interlocked and glued
+
+9)The paper is glued together.
+
+10)Bags are Dispatched.
+
+11) Stores the paper bags.
+
+12)Hence paper bags are stored.
+
+13)The switch of the machine is turned off .
+
+14)The machine is turned off.
+
+15)The machine stops.
 
 ***
 # User Interaction System Behavior: 
