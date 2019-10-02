@@ -17,7 +17,7 @@
 
 1)Switching on the machine.
 
-2)The machine starts.
+2)The Machine Starts.
 
 3)Insert papers of specified dimensions.
 
@@ -29,21 +29,17 @@
 
 7)Paper is only folded such that the dimensions of paper bags is 15x10x2 cm.
 
-8)The paper is interlocked and glued
+8)The paper is glued.
 
-9)The paper is glued together.
+9)The paper is aligned such that the dimensions are 15x10x2 cm.
 
 10)Bags are Dispatched.
 
 11)Stores the paper bags.
 
-12)Hence paper bags are stored.
+12)The machine is turned off.
 
-13)The switch of the machine is turned off .
-
-14)The machine is turned off.
-
-15)The machine stops.
+13)The machine stops.
 
 ***
 # User Interaction System Behavior: 
@@ -52,13 +48,12 @@
 |----------------|----------------------------------|
 | Turn on the power supply| Machine gets activated  |
 | Insert the paper        | Intake of paper         |
-| | Transfers the paper into the folding subsystem  |
-| | Folding takes place |
-| | transferred to gluing subsystem |
-| | Gluing takes place |
-| | Alerts on process completion |
+| | Transfers the paper into the gluing subsystem  |
+| | gluing takes place |
+| | transferred to folding subsystem |
+| | Folding takes place and the alignment of paper is done.  |
 | | The paper bag is obtained as the final output and stored in a box | 
-
+|Collect the paper bag.| |
 
 ***
 ![functional tree](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/functional%20tree%20new.jpg)
