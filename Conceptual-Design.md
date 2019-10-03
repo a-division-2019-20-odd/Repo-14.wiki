@@ -11,7 +11,7 @@
 
 ***
 ### Black Box Container:
-![black box](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/Black%20box.jpg)
+![](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-02%20at%208.57.02%20PM.jpeg)
 ***
 ### Main functions of paper bag making machine:
 
