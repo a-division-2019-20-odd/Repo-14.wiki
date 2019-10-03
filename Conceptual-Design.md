@@ -56,7 +56,8 @@
 |Collect the paper bag.| |
 
 ***
-![functional tree](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/functional%20tree%20new.jpg)
+Function tree:
+![](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-02%20at%208.57.02%20PM%20(1).jpeg)
 Glass box
 ![glass box](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/Glass%20box.jpg)
 ### Morphological chart:
