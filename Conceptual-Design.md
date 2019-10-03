@@ -59,7 +59,7 @@
 Function tree:
 ![](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-02%20at%208.57.02%20PM%20(1).jpeg)
 Glass box
-![](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-03%20at%2010.04.04%20AM.jpeg)
+![](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-02%20at%208.57.02%20PM%20(2).jpeg)
 ### Morphological chart:
 ***
 |    Functions  | Mean 1         |   Mean 2       |   Mean 3            |           Mean 4           |
