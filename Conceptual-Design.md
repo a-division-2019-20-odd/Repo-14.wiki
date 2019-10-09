@@ -14,31 +14,32 @@
 ***
 ### Main functions of paper bag making machine:
 
+
+
+
 1)Switching on the machine.
 
-2)The Machine Starts.
+2)Insert papers of specified dimensions.
 
-3)Insert papers of specified dimensions.
+3)Receives the paper of certain dimensions one by one.
 
-4)Receives the paper of certain dimensions one by one.
+4)Indicates the presence of paper and glue.
 
-5)Indicates the presence of paper and glue.
+5)Folds the paper .
 
-6)Folds the paper .
+6)Paper is only folded such that the dimensions of paper bags is 15x10x2 cm.
 
-7)Paper is only folded such that the dimensions of paper bags is 15x10x2 cm.
+7)The paper is glued.
 
-8)The paper is glued.
+8)The paper is aligned such that the dimensions are 15x10x2 cm.
 
-9)The paper is aligned such that the dimensions are 15x10x2 cm.
+9)Bags are Dispatched.
 
-10)Bags are Dispatched.
+10)Stores the paper bags.
 
-11)Stores the paper bags.
+11)The machine is turned off.
 
-12)The machine is turned off.
 
-13)The machine stops.
 
 ***
 # User Interaction System Behavior: 
@@ -70,3 +71,53 @@
 |5) Transporting the paper bag| Conveyor Belt![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQzGC9Fd1DvkjmiKIdvhZylI7mOoidX_6CU6h5HeGXCrBUuB-3)|Rollers ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqS4__a9kl5EFopdHEhsBq2SJNt10hRz8LjoLwCPOQUNc6BRyctQ)| By Hand ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKerTnnjyWMqEDdhr9eu0qNQHJ5ZL8GLC2Yl79m4M56wX4GXm8Dw)| | Mechanical push | Robotic Arm|
 
  
+Objectives:  
+User friendly .
+Semi-automatic. 
+Good quality.  
+Portability.
+
+|Objectives     | Weightage        |
+|---------------|------------------|
+|User friendly  |   6              |
+|Semi automatic |   8              |
+|Good quality   |   9              |
+|Portability    |   7              |
+
+Pugh chart
+
+|Objectives   |Design idea 1|Design idea 2|Design idea 3|Design idea 4|
+|-------------|-------------|-------------|-------------|-------------|
+|user friendly|     +       |     0       |         +   |     ++      |
+|Semiautomatic|    +        |    +        |      +      |    +       |
+|Good quality |    -        |     -       |     +       |   ++        |
+|Portability  |      +      |     ++      |     0       |    0        |
+|+Score       |     21      |    22       |    23       |      34     |
+| -Score      |     9       |   9         |          0  |     0       |
+|Total        |     12      |13           |23           |    34       |
+
+The best selected concept is:Design 4
+
+Justifications
+
+|Design Idea  |                       |   Score given   |       Justification                                    |
+|-------------|-----------------------|-----------------|--------------------------------------------------------|
+|       1     |User friendly          |     +           |It just requires two inputs                             |
+|             |Semi automatic         |     +           |The only manual work required is feeding the paper sheet|
+|             |Good Quality           |     -           |The frame work is very weak and the stands are thin     |
+|             |Portability            |     +           |As it is a slim model it is easily portable             |
+|         2   |User friendly          |     0           |High risk of paper sheets moving out of conveyer belt   |
+|             |Semi automatic         |    +            |The user has to feed only one paper sheet               |
+|             |Good quality           |     -           |Gap between the stands is more so less support          |
+|             |Portability            |     ++          |since it is a small model it is easily portable         |
+|          3  |User friendly          |    +            |Indicates presence of paper,only 2paper inputs required |
+|             |Semi automatic         |     +           |The rollers pull the paper in & it becomes easy for user|
+|             |Good quality           |     +           |Wooden frame work is used and stands have rubber grip   |
+|             |Portability            |      0          |This model has greater length so portability is difficult|
+|         4   |User friendly          |    ++           |Indicates presence of paper & has protective barricade  |
+|             |Semi automatic         |   +             |paper input mode is easy to use                         |
+|             |Good quality           |    ++           |The stands are very strong and thick and it has low elevation|
+|             |Portability            |    0            |As it is a heavy model its portability is a bit difficult|
+  
+                                                                                                     
+                                                         
