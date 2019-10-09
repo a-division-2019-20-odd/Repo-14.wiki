@@ -1,5 +1,4 @@
-![Design 1](c:\Users\LEGION\Downloads)|                                             PROBLEM DEFINITION                                                          |                  
-|-------------------------------------------------------------------------------------------------------------------------|                                        
+
 |Design a paper bag making machine which is portable. It aims to be semi-automatic, should be semi user-friendly and is of a good quality( Rigid, non-toxic and stable). The budget should be constrained to Rs 3000 and the size of the machine should be 2x2x2 ft. Paper Sensors should be there. The paper should be folded and glued appropriately and the shape of the bag should be rectangular with dimensions of paper bags 15x10x2 cm. Work should strictly be completed before 3 months. The machine should also give a beep sound on completion of the paper bags.|
 ***
 ### List the inputs, outputs of the system:
