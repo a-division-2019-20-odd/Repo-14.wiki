@@ -69,15 +69,5 @@
 |3) Gluing the paper| Glue ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFx4eMmBT5bM9c30S4He-TGdFoOmnFDGZfM9xdXCgi5NJGxWid)| Thread ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT38UlZfagogaWJzLPZk4UKWWf14MzHrxwL8R8jp4ZTfX8Nhvdf)| Tape![](https://images.uline.com/is/image/content/dam/images/S/S0500/S-317.jpg?$Mobile_SI$&iccEmbed=1&icc=AdobeRGB) | Adhesives             |
 |4) Indication of process completion| Alarm| Buzzer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTthEENITPByOQcOOggMxV2v6YO6BldHUaMjVpEOlLL-8LoodVe)|LED Lights![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6mf8DkaYb_3Iv2i8bcWNqYevxIqGLrB2FuOpDEy4BMbcFgfQI)|Sensors                             |
 |5) Transporting the paper bag| Conveyor Belt![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQzGC9Fd1DvkjmiKIdvhZylI7mOoidX_6CU6h5HeGXCrBUuB-3)|Rollers ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqS4__a9kl5EFopdHEhsBq2SJNt10hRz8LjoLwCPOQUNc6BRyctQ)| By Hand ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKerTnnjyWMqEDdhr9eu0qNQHJ5ZL8GLC2Yl79m4M56wX4GXm8Dw)| | Mechanical push | Robotic Arm|
-***
 
-![design 1](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%201.jfif)
-# Design 1
-***
-![design 2](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%202.jfif)
-# Design 2
-***
-![design 3](https://github.com/a-division-2019-20-odd/Repo-14/blob/master/design%203.jfif)
-# Design 3
-***
  
